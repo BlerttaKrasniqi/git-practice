@@ -4,4 +4,8 @@ change 2 of the file
 3rd change of the file
 This file should contain the details of the app
 
+<<<<<<< HEAD
 master branch changes
+=======
+Feature branch changes
+>>>>>>> feature-1
